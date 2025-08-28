@@ -1,4 +1,4 @@
-# Epiverse-TRACE Statistics
+# Epiverse-TRACE Statistics test
 
 This repository stores data and generates visualizations for public statistics about the [Epiverse-TRACE](https://github.com/epiverse-trace) project, including package downloads, GitHub metrics, and academic citations.
 
