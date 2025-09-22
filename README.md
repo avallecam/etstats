@@ -6,7 +6,7 @@ This repository stores data and generates visualizations for public statistics a
 
 The site provides comprehensive analytics and metrics for the Epiverse-TRACE ecosystem:
 
-- **CRAN Statistics**: Download counts and trends for Epiverse-TRACE packages published on CRAN
+- **CRAN Statistics**: Download counts and trends for Epiverse-TRACE packages published on CRAN.
 - **GitHub Statistics**: Repository stars, followers, and engagement metrics across the organization
 - **Citations**: Academic papers and publications that cite Epiverse-TRACE packages and the project
 
